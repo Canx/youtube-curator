@@ -1,0 +1,23 @@
+# Secrets, OAuth & local profile data
+client_secret.json
+*client_secret*.json
+token.json
+backend/data/
+*.env
+.env
+
+# Databases
+*.db
+*.sqlite3
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+
+# Node / Frontend
+node_modules/
+frontend/dist/
+frontend/.vite/
+*.tsbuildinfo
